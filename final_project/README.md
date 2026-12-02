@@ -1,6 +1,7 @@
 # Do Treasury Yields React to Tone or Semantic Novelty?
 
 **Incremental explanatory power of FOMC statement tone and semantic novelty**
+
 DATASCI 507 final project, University of Michigan, Fall 2026
 
 ## Question
