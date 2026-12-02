@@ -1,0 +1,48 @@
+{
+  "raw_records": 206,
+  "date_extraction_failed": 0,
+  "date_corrections": [
+    {
+      "recorded": "2007-06-18",
+      "corrected": "2007-06-28"
+    }
+  ],
+  "texts_with_garbled_characters": 44,
+  "non_statement_documents_removed": [
+    {
+      "date": "2020-03-31",
+      "header": "March 31, 2020 Federal Reserve announces establishment of a temporary FIMA Repo Facility to help support the s"
+    },
+    {
+      "date": "2020-08-27",
+      "header": "August 27, 2020 Federal Open Market Committee announces approval of updates to its Statement on Longer-Run Goa"
+    }
+  ],
+  "statements_after_cleaning": 204,
+  "statements_with_release_time": 76,
+  "off_schedule_release_times": {
+    "2020-03-03": "10:00 a.m.",
+    "2020-03-15": "5:00 p.m.",
+    "2020-03-23": "8:00 a.m."
+  },
+  "date_range": [
+    "2000-02-02",
+    "2025-03-19"
+  ],
+  "statements_by_chair": {
+    "Ben Bernanke": 64,
+    "Jerome Powell": 59,
+    "Alan Greenspan": 49,
+    "Janet Yellen": 32
+  },
+  "clean_length_chars": {
+    "count": 204.0,
+    "mean": 2307.0,
+    "std": 1134.0,
+    "min": 620.0,
+    "25%": 1270.0,
+    "50%": 2062.0,
+    "75%": 3018.0,
+    "max": 5531.0
+  }
+}

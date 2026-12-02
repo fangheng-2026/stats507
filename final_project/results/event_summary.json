@@ -1,0 +1,15 @@
+{
+  "statements_without_yield": [
+    "2020-03-15"
+  ],
+  "statements": 204,
+  "regression_sample": 202,
+  "decisions": {
+    "hold": 138,
+    "hike": 39,
+    "cut": 25
+  },
+  "unscheduled_in_sample": 2,
+  "sep_in_sample": 56,
+  "zlb_in_sample": 73
+}
