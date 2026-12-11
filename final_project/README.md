@@ -4,6 +4,8 @@
 
 DATASCI 507 final project, University of Michigan, Fall 2026
 
+**Report:** [`Final_Project.pdf`](Final_Project.pdf) (IEEE conference format, 5 pages)
+
 ## Question
 
 On days when the Federal Open Market Committee (FOMC) releases a statement, the policy-rate decision is usually expected by markets in advance. Does the *wording* of the statement help explain the Treasury yield reaction beyond the decision itself?
@@ -29,6 +31,7 @@ Daily yields include other news from the same day, so all results are associatio
 ## Repository structure
 
 ```
+Final_Project.pdf          the report (IEEE conference format)
 01_build_dataset.ipynb     load statements, fix dates and encoding, remove non-statement documents
 02_tone_classifier.ipynb   fine-tune roberta-base for hawkish/dovish/neutral sentences (weighted F1 0.669)
 03_text_features.ipynb     semantic novelty, TF-IDF novelty, tone, each also without rate-decision sentences
