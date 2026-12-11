@@ -21,8 +21,8 @@ Both models control for the announced rate change, Summary of Economic Projectio
 
 - **The announced rate change alone explains almost none of the 2-year yield move** on statement days (coefficient 0.003 bp per bp, p = 0.94), consistent with markets pricing in most decisions in advance.
 - **Tone:** a one-standard-deviation more hawkish shift is associated with a 0.44 bp higher 2-year yield, but this is not statistically significant (HC3 p = 0.42; bootstrap 95% CI [-0.48, 1.54]). In the ZLB subsample the effect is larger, 2.32 bp (HC3 p = 0.055; bootstrap CI [0.35, 4.86]); this is one of twelve robustness specifications and is treated as suggestive.
-- **Novelty:** transformer-based semantic novelty is not significant (0.45 bp per SD, p = 0.17), while **TF-IDF lexical novelty is** (0.78 bp per SD, p = 0.020; bootstrap CI [0.13, 1.48]). With both in one model, TF-IDF carries the signal and the transformer measure adds nothing beyond it.
-- **Out of sample** (trained on 2000-2017, tested on 2017-2025), adding TF-IDF novelty lowers the mean absolute error of the magnitude model from 3.78 to 3.50 bp; transformer novelty lowers it to 3.69 bp; tone barely changes the direction model.
+- **Novelty:** transformer-based semantic novelty is not significant (0.45 bp per SD, p = 0.17), while **TF-IDF lexical novelty is** (0.78 bp per SD, p = 0.020; bootstrap CI [0.13, 1.48]). Because four novelty measures are tested, this is moderate evidence rather than a firm finding (it does not pass a Bonferroni threshold of 0.0125). With both in one model, the transformer measure shows no clear explanatory power beyond TF-IDF.
+- **Out of sample** (trained on 2000-2017, tested on 2017-2025), adding TF-IDF novelty lowers the mean absolute error of the magnitude model from 3.78 to 3.50 bp (3.48 bp when the TF-IDF weights are fitted on training statements only, so no test-period text is used); transformer novelty lowers it to 3.69 bp; tone barely changes the direction model.
 
 Daily yields include other news from the same day, so all results are associations on announcement days, not causal effects.
 
