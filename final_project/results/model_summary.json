@@ -39,6 +39,14 @@
     },
     {
       "model": "Magnitude",
+      "text": "z_novelty_tfidf_tr",
+      "rmse_base": 5.2352379330863785,
+      "rmse_text": 5.216146748509203,
+      "mae_base": 3.7812299160031326,
+      "mae_text": 3.484323604473463
+    },
+    {
+      "model": "Magnitude",
       "text": "z_novelty_tfidf",
       "rmse_base": 5.2352379330863785,
       "rmse_text": 5.199456292613878,
